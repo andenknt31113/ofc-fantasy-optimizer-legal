@@ -20,28 +20,40 @@
   「プライバシーポリシー URL」はどちらもこのページを指す。
 -->
 <h1>プライバシーポリシー</h1>
-<p class="updated">最終更新日: 2026-11-25</p>
+<p class="updated">最終更新日: 2026-11-30</p>
 
 <h2>基本方針</h2>
-<p>OFC Optimizer（旧称：OFC Fantasy Optimizer、以下「本アプリ」）は、データ収集を最小限にすることを設計原則としています。ゲームの計算（配置の最適化・対戦 AI・採点・1 局レビュー）はすべてお使いの端末・ブラウザ内で実行され、あなたの手札・配置・対戦履歴が外部サーバーへ送信されることはありません。</p>
+<p>OFC Optimizer（旧称：OFC Fantasy Optimizer、以下「本アプリ」）は、データ収集を最小限にすることを設計原則としています。ゲームの計算（配置の最適化・対戦 AI・採点・1 局レビュー）はすべてお使いの端末・ブラウザ内で実行され、計算のためにあなたの手札・配置・対戦履歴が外部サーバーへ送信されることはありません。Web 版で任意にログインした場合に限り、対局履歴と保存した局面を端末間で同期するためにサーバーへ保存します（下記「アカウント認証（Web 版・任意）」）。</p>
 
 <h2>端末内に保存される情報</h2>
-<p>対戦の進行状況・スタッツ・設定・言語などは、お使いの端末（またはブラウザ）のローカル領域にのみ保存されます。アプリ削除やブラウザデータ消去により消去されます。</p>
+<p>対戦の進行状況・スタッツ・設定・言語などは、お使いの端末（またはブラウザ）のローカル領域に保存されます。アプリ削除やブラウザデータ消去により消去されます。</p>
 
 <h2>アカウント認証（Web 版・任意）</h2>
-<p>Web 版（app.ofcoptimizer.com）で任意に Google アカウントでログインした場合、認証およびプラン状態の同期に必要な最小限の情報（Google ユーザー ID・メールアドレス・表示名・セッション情報）のみを Cloudflare 上のデータベースに保存します。ログインを行わずに無料範囲を利用することも可能です。アカウント削除をご希望の場合はお問い合わせ窓口までご連絡ください。</p>
+<p>Web 版（app.ofcoptimizer.com）で任意に Google アカウントでログインした場合、次の情報を Cloudflare 上のデータベースに保存します。ログインしなくても無料範囲は利用できます。</p>
+<ul>
+  <li><strong>アカウント情報</strong> — Google ユーザー ID・メールアドレス・表示名・プロフィール画像の URL・ログイン状態を保つためのセッション情報（30 日で失効）</li>
+  <li><strong>同期データ</strong> — ログイン中の対局履歴と保存した局面。別の端末やブラウザでも同じ内容を使えるようにするためです。</li>
+</ul>
+<p>Google から受け取った情報は、ログインと上記の同期のためだけに使います。販売や広告への利用、第三者への提供はしません。アカウントと同期データの削除をご希望の場合は、お問い合わせ窓口までご連絡ください。</p>
+
+<h2>Web 版の利用回数の管理</h2>
+<p>Web 版の無料範囲を管理するため、機能ごとの 1 日の利用回数をサーバーに記録します。ログインしていない場合は、IP アドレスから作った元に戻せない値（ハッシュ）で回数を数え、IP アドレスそのものは保存しません。</p>
+
+<h2>Pro の先行案内（Web 版・任意）</h2>
+<p>Web 版の先行案内フォームにメールアドレスを登録した場合、案内をお送りするためだけに、メールアドレスと登録時の言語・利用環境の種類・国・登録した画面を保存します。連続登録を防ぐため、IP アドレスから作った元に戻せない値も使います。登録の取り消しはお問い合わせ窓口で受け付けます。</p>
 
 <h2>第三者サービス</h2>
 <p>本アプリおよび Web 版は次の外部サービスを利用します。各サービスには、それぞれのプライバシーポリシーが適用されます。</p>
 <ul>
   <li><strong>Google AdMob</strong>（iOS アプリ版・広告配信）— 本アプリは広告を<strong>非パーソナライズ（npa=1）</strong>で要求し、トラッキング許可（ATT）の取得も行いません。広告配信に伴い、広告識別子を含まないデバイス情報が Google に送信される場合があります。詳細は <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>をご覧ください。</li>
-  <li><strong>RevenueCat</strong>（購入・プラン管理）— プレミアム購入・復元およびプラン状態の照合に利用します。購入情報（トランザクション・アプリユーザー ID）が RevenueCat に送信されます。詳細は <a href="https://www.revenuecat.com/privacy">RevenueCat のプライバシーポリシー</a>をご覧ください。</li>
+  <li><strong>RevenueCat</strong>（購入・プラン管理）— 有料プラン（スタンダード / Pro）の購入・復元およびプラン状態の照合に利用します。購入情報（トランザクション・アプリユーザー ID）が RevenueCat に送信されます。詳細は <a href="https://www.revenuecat.com/privacy">RevenueCat のプライバシーポリシー</a>をご覧ください。</li>
   <li><strong>Cloudflare Web Analytics</strong>（Web 版のみ）— サイト・Web 版の利用傾向を把握するために、Cookie や個人識別子を使用しない匿名アクセス集計を利用します。詳細は <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare のプライバシーポリシー</a>をご覧ください。</li>
   <li><strong>Google OAuth</strong>（Web 版ログイン時のみ）— ユーザーが任意で Google ログインを実行した場合にのみ認証に利用します。</li>
 </ul>
 
 <h2>診断情報</h2>
-<p>アプリ内のエラー記録は端末内にのみ保存され、自動送信は一切ありません。設定画面の「診断情報」からユーザー自身がコピーして開発者に共有する場合のみ、その内容（エラー種別・機種・言語などの技術情報。手札・対戦履歴・識別子は含まれません）が開発者に届きます。</p>
+<p>iOS アプリでは、エラー記録は端末内にのみ保存され、自動送信はありません。設定画面の「診断情報」からユーザー自身がコピーして開発者に共有する場合のみ、その内容（エラー種別・機種・言語などの技術情報。手札・対戦履歴・識別子は含まれません）が開発者に届きます。</p>
+<p>Web 版では、不具合を見つけて直すため、エラーの種類・メッセージ・発生箇所・画面・アプリのバージョン・動作環境の種類を自動で送信します。手札・対戦履歴・アカウント情報・IP アドレスは含みません（短時間の連続送信を防ぐため、IP アドレスから作った元に戻せない値を 1 日単位で使います）。</p>
 
 <h2>お問い合わせ</h2>
 <p>プライバシーおよびアカウント削除に関するご質問は <a href="mailto:support@ofcoptimizer.com">support@ofcoptimizer.com</a> までご連絡ください。</p>
@@ -49,14 +61,23 @@
 <hr>
 
 <h1 class="en">Privacy Policy (English)</h1>
-<p class="updated en">Last updated: 2026-11-25</p>
+<p class="updated en">Last updated: 2026-11-30</p>
 <div class="en">
 <h2>Principles</h2>
-<p>OFC Optimizer (formerly OFC Fantasy Optimizer) is designed around minimal data collection. All game calculations (placement optimization, CPU opponent, scoring, and hand review) run locally on your device or browser. Your hands, placements, and match history are never sent to our servers.</p>
+<p>OFC Optimizer (formerly OFC Fantasy Optimizer) is designed around minimal data collection. All game calculations (placement optimization, CPU opponent, scoring, and hand review) run locally on your device or browser, and your hands, placements, and match history are never sent to our servers for these calculations. Only if you optionally sign in on the Web version do we store your battle history and saved spots on our servers so they sync across devices (see "Optional Account Sign-In (Web Version)" below).</p>
 <h2>Data stored on your device</h2>
-<p>Match progress, stats, preferences, and language are stored only in your device or browser local storage and are removed when you delete the app or clear browser data.</p>
+<p>Match progress, stats, preferences, and language are stored in your device or browser local storage and are removed when you delete the app or clear browser data.</p>
 <h2>Optional Account Sign-In (Web Version)</h2>
-<p>If you optionally sign in with Google on the Web version (app.ofcoptimizer.com), only the minimum account details required for authentication and plan sync (Google user ID, email address, display name, and session token hash) are stored on Cloudflare infrastructure. You may use the free tier without signing in. Contact us anytime to request account deletion.</p>
+<p>If you optionally sign in with Google on the Web version (app.ofcoptimizer.com), we store the following in a database on Cloudflare. You can use the free tier without signing in.</p>
+<ul>
+  <li><strong>Account details</strong> — Google user ID, email address, display name, profile image URL, and session information that keeps you signed in (expires after 30 days).</li>
+  <li><strong>Synced data</strong> — your battle history and saved spots while signed in, so you can use them across devices and browsers.</li>
+</ul>
+<p>Information received from Google is used only for sign-in and the sync described above. We do not sell it, use it for advertising, or share it with third parties. Contact us anytime to request deletion of your account and synced data.</p>
+<h2>Web Usage Limits</h2>
+<p>To manage the Web version's free tier, we record daily usage counts per feature on our servers. If you are not signed in, counts are keyed by an irreversible hash derived from your IP address; the IP address itself is not stored.</p>
+<h2>Pro Early Access (Web Version, Optional)</h2>
+<p>If you join the early-access list on the Web version, we store your email address together with your language, platform type, country, and the screen you signed up from, solely to send you the announcement. An irreversible hash derived from your IP address is used to prevent repeated sign-ups. Contact us anytime to be removed from the list.</p>
 <h2>Third-party services</h2>
 <ul>
   <li><strong>Google AdMob</strong> (iOS ad delivery) — ads are requested in <strong>non-personalized mode (npa=1)</strong> and the app never requests App Tracking Transparency permission. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
@@ -65,7 +86,8 @@
   <li><strong>Google OAuth</strong> (optional Web sign-in only) — used solely when you choose to sign in with Google.</li>
 </ul>
 <h2>Diagnostics</h2>
-<p>Error logs are stored only on the device and are never transmitted automatically. They reach the developer only when you copy them yourself from Settings → Diagnostics (technical information only; no hands, history, or identifiers).</p>
+<p>In the iOS app, error logs are stored only on the device and are never transmitted automatically. They reach the developer only when you copy them yourself from Settings → Diagnostics (technical information only; no hands, history, or identifiers).</p>
+<p>On the Web version, to find and fix bugs, we automatically send error reports containing the error type, message, location, screen, app version, and platform type. They never include your hands, history, account details, or IP address (an irreversible daily hash derived from your IP address is used only to limit repeated reports).</p>
 <h2>Contact</h2>
 <p>For privacy or account deletion inquiries, contact <a href="mailto:support@ofcoptimizer.com">support@ofcoptimizer.com</a>.</p>
 </div>
