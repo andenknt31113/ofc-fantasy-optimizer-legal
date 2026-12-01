@@ -20,7 +20,7 @@
   「プライバシーポリシー URL」はどちらもこのページを指す。
 -->
 <h1>プライバシーポリシー</h1>
-<p class="updated">最終更新日: 2026-11-30</p>
+<p class="updated">最終更新日: 2026-12-01</p>
 
 <h2>基本方針</h2>
 <p>OFC Optimizer（旧称：OFC Fantasy Optimizer、以下「本アプリ」）は、データ収集を最小限にすることを設計原則としています。ゲームの計算（配置の最適化・対戦 AI・採点・1 局レビュー）はすべてお使いの端末・ブラウザ内で実行され、計算のためにあなたの手札・配置・対戦履歴が外部サーバーへ送信されることはありません。Web 版で任意にログインした場合に限り、対局履歴と保存した局面を端末間で同期するためにサーバーへ保存します（下記「アカウント認証（Web 版・任意）」）。</p>
@@ -34,7 +34,10 @@
   <li><strong>アカウント情報</strong> — Google ユーザー ID・メールアドレス・表示名・プロフィール画像の URL・ログイン状態を保つためのセッション情報（30 日で失効）</li>
   <li><strong>同期データ</strong> — ログイン中の対局履歴と保存した局面。別の端末やブラウザでも同じ内容を使えるようにするためです。</li>
 </ul>
-<p>Google から受け取った情報は、ログインと上記の同期のためだけに使います。販売や広告への利用、第三者への提供はしません。アカウントと同期データの削除をご希望の場合は、お問い合わせ窓口までご連絡ください。</p>
+<p>Google から受け取った情報は、ログイン・上記の同期、およびお客様自身が Web 版の有料プラン購入や iOS アプリとのプラン連携を行う際の契約状態の紐付けのためだけに使います。販売や広告への利用、これら以外の目的での第三者への提供はしません。アカウントと同期データの削除をご希望の場合は、お問い合わせ窓口までご連絡ください。</p>
+
+<h2>iOS と Web のアカウント連携（任意）</h2>
+<p>iOS アプリと Web 版の間で有料プランを共有するために連携コードを発行した場合、8 桁の一時コード（復元できないハッシュ値として保存・10 分で失効・1 回限り有効）を Cloudflare 上のデータベースに一時記録します。不正試行を防ぐため、IP アドレスから作った元に戻せない値で短時間の試行回数を制限します。</p>
 
 <h2>Web 版の利用回数の管理</h2>
 <p>Web 版の無料範囲を管理するため、機能ごとの 1 日の利用回数をサーバーに記録します。ログインしていない場合は、IP アドレスから作った元に戻せない値（ハッシュ）で回数を数え、IP アドレスそのものは保存しません。</p>
@@ -46,7 +49,8 @@
 <p>本アプリおよび Web 版は次の外部サービスを利用します。各サービスには、それぞれのプライバシーポリシーが適用されます。</p>
 <ul>
   <li><strong>Google AdMob</strong>（iOS アプリ版・広告配信）— 本アプリは広告を<strong>非パーソナライズ（npa=1）</strong>で要求し、トラッキング許可（ATT）の取得も行いません。広告配信に伴い、広告識別子を含まないデバイス情報が Google に送信される場合があります。詳細は <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>をご覧ください。</li>
-  <li><strong>RevenueCat</strong>（購入・プラン管理）— 有料プラン（スタンダード / Pro）の購入・復元およびプラン状態の照合に利用します。購入情報（トランザクション・アプリユーザー ID）が RevenueCat に送信されます。詳細は <a href="https://www.revenuecat.com/privacy">RevenueCat のプライバシーポリシー</a>をご覧ください。</li>
+  <li><strong>RevenueCat</strong>（購入・プラン管理）— 有料プラン（スタンダード / Pro、および Web 版 Pro）の購入・復元・プラン状態の照合に利用します。購入情報（トランザクション・アプリユーザー ID）に加え、Web 版から有料プランを購入する場合はアカウントのメールアドレスが RevenueCat に送信されます。詳細は <a href="https://www.revenuecat.com/privacy">RevenueCat のプライバシーポリシー</a>をご覧ください。</li>
+  <li><strong>Stripe</strong>（Web 版有料プランの決済処理）— Web 版の有料プラン決済を安全に処理するために利用します。お支払い時にメールアドレス・請求関連情報・決済情報が Stripe へ送信・処理されます（クレジットカード番号等の決済情報は当方のサーバーには保存されません）。詳細は <a href="https://stripe.com/jp/privacy">Stripe のプライバシーポリシー</a>をご覧ください。</li>
   <li><strong>Cloudflare Web Analytics</strong>（Web 版のみ）— サイト・Web 版の利用傾向を把握するために、Cookie や個人識別子を使用しない匿名アクセス集計を利用します。詳細は <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare のプライバシーポリシー</a>をご覧ください。</li>
   <li><strong>Google OAuth</strong>（Web 版ログイン時のみ）— ユーザーが任意で Google ログインを実行した場合にのみ認証に利用します。</li>
 </ul>
@@ -61,7 +65,7 @@
 <hr>
 
 <h1 class="en">Privacy Policy (English)</h1>
-<p class="updated en">Last updated: 2026-11-30</p>
+<p class="updated en">Last updated: 2026-12-01</p>
 <div class="en">
 <h2>Principles</h2>
 <p>OFC Optimizer (formerly OFC Fantasy Optimizer) is designed around minimal data collection. All game calculations (placement optimization, CPU opponent, scoring, and hand review) run locally on your device or browser, and your hands, placements, and match history are never sent to our servers for these calculations. Only if you optionally sign in on the Web version do we store your battle history and saved spots on our servers so they sync across devices (see "Optional Account Sign-In (Web Version)" below).</p>
@@ -73,7 +77,9 @@
   <li><strong>Account details</strong> — Google user ID, email address, display name, profile image URL, and session information that keeps you signed in (expires after 30 days).</li>
   <li><strong>Synced data</strong> — your battle history and saved spots while signed in, so you can use them across devices and browsers.</li>
 </ul>
-<p>Information received from Google is used only for sign-in and the sync described above. We do not sell it, use it for advertising, or share it with third parties. Contact us anytime to request deletion of your account and synced data.</p>
+<p>Information received from Google is used only for sign-in, the sync described above, and—when you choose to subscribe on the Web or link with the iOS app—associating your subscription status. We do not sell it, use it for advertising, or share it with third parties for unrelated purposes. Contact us anytime to request deletion of your account and synced data.</p>
+<h2>iOS &amp; Web Account Linking (Optional)</h2>
+<p>When you generate a link code to share a subscription between the iOS app and the Web version, we temporarily store an irreversible hash of the 8-character one-time code (expires in 10 minutes, single-use) in our Cloudflare database. An irreversible hash derived from your IP address is used solely to rate-limit failed attempts.</p>
 <h2>Web Usage Limits</h2>
 <p>To manage the Web version's free tier, we record daily usage counts per feature on our servers. If you are not signed in, counts are keyed by an irreversible hash derived from your IP address; the IP address itself is not stored.</p>
 <h2>Pro Early Access (Web Version, Optional)</h2>
@@ -81,7 +87,8 @@
 <h2>Third-party services</h2>
 <ul>
   <li><strong>Google AdMob</strong> (iOS ad delivery) — ads are requested in <strong>non-personalized mode (npa=1)</strong> and the app never requests App Tracking Transparency permission. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
-  <li><strong>RevenueCat</strong> (purchases &amp; entitlements) — handles subscription purchase, restore, and entitlement verification using transaction data and an app user ID. See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
+  <li><strong>RevenueCat</strong> (purchases &amp; entitlements) — handles subscription purchase, restore, and entitlement verification using transaction data and an app user ID; for Web Pro purchases, your email address is also passed to RevenueCat for billing and receipt management. See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.</li>
+  <li><strong>Stripe</strong> (Web subscription payment processing) — processes Web Pro payments securely. Your email address and billing/payment details are submitted directly to Stripe (we do not store payment card numbers on our servers). See <a href="https://stripe.com/privacy">Stripe's Privacy Policy</a>.</li>
   <li><strong>Cloudflare Web Analytics</strong> (Web only) — privacy-first, cookieless aggregate traffic analytics with no personal identifiers. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>.</li>
   <li><strong>Google OAuth</strong> (optional Web sign-in only) — used solely when you choose to sign in with Google.</li>
 </ul>
